@@ -1,4 +1,6 @@
-# Jibesh's Windows rice
+# J&W Jibesh's Windows rice
+
+### [GET STARTED](https://arjc.github.io/j-w/)
 
 ![Desktop setup](.public/riced.png)
 
